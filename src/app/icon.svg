@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <clipPath id="iconClip">
+      <rect x="0" y="0" width="500" height="500" rx="100"/>
+    </clipPath>
+    <linearGradient id="yellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD51A"/>
+      <stop offset="1" stop-color="#FFC400"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full app icon: seamlessly fills 500x500 with smooth rx=100 corners -->
+  <g clip-path="url(#iconClip)">
+    <rect width="500" height="500" fill="#0B0B0C"/>
+
+    <!-- Yellow sweeping lower section -->
+    <path d="M0 372
+             C105 425 207 432 301 404
+             C375 382 439 333 500 276
+             L500 500 L0 500 Z"
+          fill="url(#yellow)"/>
+
+    <!-- Parking/location pin -->
+    <path d="M250 72
+             C193 72 154 113 154 166
+             C154 222 202 269 250 319
+             C298 269 346 222 346 166
+             C346 113 307 72 250 72 Z"
+          fill="url(#yellow)"/>
+
+    <!-- White center -->
+    <circle cx="250" cy="165" r="76" fill="#FFFFFF"/>
+
+    <!-- P -->
+    <path d="M218 218
+             L218 113
+             L258 113
+             C288 113 307 130 307 157
+             C307 184 288 200 258 200
+             L244 200
+             L244 218 Z
+             M244 137
+             L244 176
+             L257 176
+             C272 176 281 169 281 157
+             C281 145 272 137 257 137 Z"
+          fill="#0B0B0C"/>
+  </g>
+
+  <!-- Smooth rounded app-icon edge -->
+  <rect x="1" y="1" width="498" height="498" rx="99"
+        fill="none" stroke="#161617" stroke-width="2"/>
+</svg>

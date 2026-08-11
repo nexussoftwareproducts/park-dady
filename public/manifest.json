@@ -1,13 +1,19 @@
 {
-  "name": "Park Dady - Smart Parking & EV PWA",
-  "short_name": "Park Dady",
-  "description": "Find, reserve & navigate to available parking spots, EV charging hubs, and monetize your parking space.",
+  "name": "parkdady — Smart Parking & Space Marketplace",
+  "short_name": "parkdady",
+  "description": "Find, reserve & book verified car and bike parking spots or monetize your parking space.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#3b82f6",
+  "background_color": "#FFFDF6",
+  "theme_color": "#ffd51a",
   "orientation": "portrait-primary",
   "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
     {
       "src": "/icons/icon-192.png",
       "sizes": "192x192",

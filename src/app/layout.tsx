@@ -45,6 +45,11 @@ export const metadata: Metadata = {
   creator: "parkdady",
   publisher: "parkdady",
   manifest: "/manifest.json",
+  icons: {
+    icon: [{ url: "/logo.svg", type: "image/svg+xml" }],
+    shortcut: "/logo.svg",
+    apple: "/logo.svg",
+  },
   alternates: {
     canonical: "https://www.parkdady.com",
   },
