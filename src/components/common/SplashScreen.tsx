@@ -72,7 +72,7 @@ export default function SplashScreen({ onFinish, autoDismissMs = 800 }: SplashSc
           width={140}
           height={140}
           priority
-          className="w-28 h-28 sm:w-36 sm:h-36 object-contain rounded-3xl shadow-xl"
+          className="w-28 h-28 sm:w-36 sm:h-36 object-contain drop-shadow-xl"
         />
 
         {/* Brand Title & Tagline */}

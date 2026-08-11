@@ -32,7 +32,7 @@ export default function PortalPage() {
               alt="parkdady logo"
               width={40}
               height={40}
-              className="w-10 h-10 object-contain rounded-xl shadow-xs"
+              className="w-10 h-10 object-contain drop-shadow-xs"
               priority
             />
             <span className="font-black text-2xl tracking-tight text-slate-900 lowercase">
@@ -140,9 +140,17 @@ export default function PortalPage() {
           </div>
         </main>
 
-        {/* 5. FOOTER */}
-        <footer className="max-w-5xl mx-auto w-full text-center text-[11px] font-bold text-slate-400 py-3 border-t border-amber-200/50 lowercase">
-          parkdady © 2026 • smart parking & space marketplace
+        {/* 5. FOOTER WITH INTERNAL SEO LINKS */}
+        <footer className="max-w-5xl mx-auto w-full text-center text-[11px] font-bold text-slate-500 py-4 border-t border-amber-200/50 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <span>parkdady © 2026 • Smart Parking & Space Marketplace</span>
+          <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-extrabold text-slate-700">
+            <Link href="/parking-near-me" className="hover:text-yellow-600 transition-colors">Parking Near Me</Link>
+            <Link href="/monthly-car-parking" className="hover:text-yellow-600 transition-colors">Monthly Parking</Link>
+            <Link href="/host/spaces" className="hover:text-yellow-600 transition-colors">Host Space</Link>
+            <Link href="/about" className="hover:text-yellow-600 transition-colors">About</Link>
+            <Link href="/contact" className="hover:text-yellow-600 transition-colors">Contact Us</Link>
+            <Link href="/faq" className="hover:text-yellow-600 transition-colors">FAQ</Link>
+          </div>
         </footer>
       </div>
     </>
